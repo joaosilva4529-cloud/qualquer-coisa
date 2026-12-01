@@ -1,323 +1,114 @@
-
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Salgaderia Tentação</title>
-    <link rel="stylesheet" href=".css/estilos.css">
+    <title>Portfólio em Dupla</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body id="inicio">
+<body>
 
-    <header class="cabecalho">
-        <div class="container">
-            <p class="frase">Sabor que chama de volta</p>
-            <h1>Salgaderia Tentação</h1>
-            <p class="apresentacao">
-                Salgados fresquinhos, pizzas deliciosas e aquele sabor
-                especial que conquista a cada mordida.
-            </p>
+    <header>
+        <h2>Nosso Portfólio</h2>
 
-            <nav>
-                <a href="#destaques">Destaques</a>
-                <a href="#cardapio">Cardápio</a>
-                <a href="#informacoes">Endereço e contato</a>
-            </nav>
-        </div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#andriele">Andriele</a>
+            <a href="#eduarda">Maria Eduarda</a>
+        </nav>
     </header>
 
-    <main>
+    <section class="inicio" id="inicio">
+        <div class="inicio-conteudo">
+            <p>DOIS CAMINHOS, UMA JORNADA</p>
+            <h1>Bem-vindos ao nosso portfólio!</h1>
+            <p>Conheça um pouco sobre nós, nossos sonhos e nossa jornada na tecnologia.</p>
 
-        <section class="abertura">
-            <div class="container">
-                <p class="etiqueta">FEITO COM CARINHO</p>
-                <h2>Uma tentação em cada mordida</h2>
-                <p>
-                    Na Salgaderia Tentação, você encontra salgados
-                    saborosos, pizzas individuais e bebidas para
-                    acompanhar seus momentos especiais.
-                </p>
-                <a class="botao" href="#cardapio">Ver nosso cardápio</a>
+            <div class="botoes">
+                <a href="#andriele">Andriele</a>
+                <a href="#eduarda">Maria Eduarda</a>
             </div>
-        </section>
-
-        <section class="secao destaques" id="destaques">
-            <div class="container">
-                <p class="etiqueta">NOSSOS FAVORITOS</p>
-                <h2>Destaques da casa</h2>
-                <p class="subtitulo">
-                    Experimente os sabores que fazem sucesso por aqui!
-                </p>
-
-                <div class="lista-cartoes">
-
-                    <article class="cartao-produto">
-                        <img
-                            src="imagens/coxinha.webp"
-                            alt="Coxinha dourada de frango"
-                        >
-                        <div class="conteudo-cartao">
-                            <h3>Coxinha de frango</h3>
-                            <p>
-                                Massa macia, frango desfiado e temperos
-                                especiais da casa.
-                            </p>
-                            <p class="preco">R$ 7,00</p>
-                        </div>
-                    </article>
-
-                    <article class="cartao-produto">
-                        <img
-                            src="imagens/pastel.jpg"
-                            alt="Pastel de carne crocante"
-                        >
-                        <div class="conteudo-cartao">
-                            <h3>Pastel de carne</h3>
-                            <p>
-                                Massa crocante com recheio de carne
-                                moída, cebola e azeitona.
-                            </p>
-                            <p class="preco">R$ 9,00</p>
-                        </div>
-                    </article>
-
-                    <article class="cartao-produto">
-                        <img
-                            src="imagens/PIZAA.jpg"
-                            alt="Pizza individual com queijo e tomate"
-                        >
-                        <div class="conteudo-cartao">
-                            <h3>Pizza individual</h3>
-                            <p>
-                                Uma pizza deliciosa, preparada com
-                                molho, queijo e ingredientes fresquinhos.
-                            </p>
-                            <p class="preco">A partir de R$ 22,00</p>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="secao cardapio" id="cardapio">
-            <div class="container">
-                <p class="etiqueta">ESCOLHA O SEU FAVORITO</p>
-                <h2>Nosso cardápio</h2>
-                <p class="subtitulo">
-                    Sabores especiais para deixar seu dia mais gostoso.
-                </p>
-
-                <div class="grupo-cardapio">
-                    <h3>Salgados</h3>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Coxinha de frango</h4>
-                            <p>Massa, frango desfiado e temperos da casa.</p>
-                        </div>
-                        <strong>R$ 7,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Coxinha com requeijão</h4>
-                            <p>Massa, frango desfiado e requeijão cremoso.</p>
-                        </div>
-                        <strong>R$ 8,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Pastel de carne</h4>
-                            <p>Massa, carne moída, cebola e azeitona.</p>
-                        </div>
-                        <strong>R$ 9,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Pastel de queijo</h4>
-                            <p>Massa, queijo muçarela e orégano.</p>
-                        </div>
-                        <strong>R$ 9,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Esfiha de carne</h4>
-                            <p>Massa assada, carne, tomate e cebola.</p>
-                        </div>
-                        <strong>R$ 7,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Enroladinho</h4>
-                            <p>Massa, salsicha e queijo.</p>
-                        </div>
-                        <strong>R$ 6,50</strong>
-                    </article>
-                </div>
-
-                <div class="grupo-cardapio">
-                    <h3>Pizzas individuais</h3>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Muçarela</h4>
-                            <p>Molho de tomate, muçarela, tomate e orégano.</p>
-                        </div>
-                        <strong>R$ 22,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Calabresa</h4>
-                            <p>Molho, muçarela, calabresa, cebola e orégano.</p>
-                        </div>
-                        <strong>R$ 24,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Frango com requeijão</h4>
-                            <p>Molho, muçarela, frango, requeijão e milho.</p>
-                        </div>
-                        <strong>R$ 26,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Portuguesa</h4>
-                            <p>Molho, muçarela, presunto, ovo, cebola e azeitona.</p>
-                        </div>
-                        <strong>R$ 27,00</strong>
-                    </article>
-                </div>
-
-                <div class="grupo-cardapio">
-                    <h3>Bebidas</h3>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Refrigerante lata</h4>
-                            <p>350 ml.</p>
-                        </div>
-                        <strong>R$ 6,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Suco de polpa</h4>
-                            <p>400 ml; consulte os sabores disponíveis.</p>
-                        </div>
-                        <strong>R$ 8,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Água mineral</h4>
-                            <p>Garrafa de 500 ml.</p>
-                        </div>
-                        <strong>R$ 4,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Café</h4>
-                            <p>Copo de 150 ml.</p>
-                        </div>
-                        <strong>R$ 4,00</strong>
-                    </article>
-                </div>
-
-                <div class="grupo-cardapio">
-                    <h3>Porções e combos</h3>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Batata frita</h4>
-                            <p>Porção pequena: R$ 12,00; grande: R$ 18,00.</p>
-                        </div>
-                        <strong>A partir de R$ 12,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Mini salgados</h4>
-                            <p>20 unidades variadas.</p>
-                        </div>
-                        <strong>R$ 28,00</strong>
-                    </article>
-
-                    <article class="item-cardapio">
-                        <div>
-                            <h4>Combo Tentação</h4>
-                            <p>Um salgado tradicional e um refrigerante em lata.</p>
-                        </div>
-                        <strong>R$ 12,00</strong>
-                    </article>
-                </div>
-
-                <p class="aviso-alergia">
-                    Os ingredientes podem variar conforme a disponibilidade.
-                    Em caso de alergia ou restrição alimentar, consulte a
-                    equipe antes de consumir.
-                </p>
-            </div>
-        </section>
-
-        <section class="secao informacoes" id="informacoes">
-            <div class="container">
-                <p class="etiqueta">VENHA NOS VISITAR</p>
-                <h2>Endereço e contato</h2>
-                <p class="subtitulo">
-                    Será um prazer receber você!
-                </p>
-
-                <div class="lista-cartoes">
-
-                    <article class="cartao-informacao">
-                        <h3>Nosso endereço</h3>
-                        <p>Alto do Morro da Paz, 67</p>
-                        <p>Centro — General Sampaio-CE</p>
-                    </article>
-
-                    <article class="cartao-informacao">
-                        <h3>Horário de funcionamento</h3>
-                        <p><strong>Segunda a sábado:</strong></p>
-                        <p>15h às 22h</p>
-                        <p><strong>Domingo:</strong></p>
-                        <p>17h às 21h</p>
-                    </article>
-
-                    <article class="cartao-informacao">
-                        <h3>Fale conosco</h3>
-                        <p>
-                            <strong>Telefone:</strong>
-                            (00) 90000-0000
-                        </p>
-                        <p>
-                            <strong>E-mail:</strong>
-                            <a href="mailto:contato@salgaderiatentacao.com">
-                                contato@salgaderiatentacao.com
-                            </a>
-                        </p>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="rodape">
-        <div class="container">
-            <h2>Salgaderia Tentação</h2>
-            <p>Sabor que chama de volta!</p>
-            <a href="#inicio">Voltar ao início ↑</a>
         </div>
+    </section>
+
+    <section class="pessoa harry" id="andriele">
+        <div class="conteudo">
+            <p class="subtitulo">OLÁ, SEJA BEM-VINDO(A)!</p>
+            <h1>Eu sou Andriele Sousa</h1>
+            <h2>Estudante de Informática</h2>
+            <p>Conheça um pouco sobre mim e minha jornada na tecnologia.</p>
+
+            <h3>Sobre mim</h3>
+            <p>Me chamo Andriele Sousa e estou sempre buscando novas experiências. Decidi mergulhar de cabeça nessa jornada e aproveitar cada oportunidade de aprendizado.</p>
+            <p>Atualmente, curso Informática na EP Deputado Roberto Mesquita.</p>
+
+            <h3>Meus hobbies</h3>
+            <ul>
+                <li>Assistir Harry Potter</li>
+                <li>Ficar com minha família e amigos</li>
+                <li>Jogar futsal</li>
+            </ul>
+
+            <h3>Minhas metas</h3>
+            <ul>
+                <li>Concluir o curso de Informática</li>
+                <li>Fazer uma boa faculdade</li>
+                <li>Ter uma boa renda financeira</li>
+                <li>Continuar sendo feliz com a vida que tenho</li>
+            </ul>
+
+            <h3>Tecnologias que estou aprendendo</h3>
+            <div class="tecnologias">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+            </div>
+
+            <a class="voltar" href="#inicio">Voltar ao início</a>
+            <a class="proxima" href="#eduarda">Próxima página →</a>
+        </div>
+    </section>
+
+    <section class="pessoa vampiros" id="eduarda">
+        <div class="conteudo">
+            <p class="subtitulo">OLÁ, SEJA BEM-VINDO(A)!</p>
+            <h1>Eu sou Maria Eduarda</h1>
+            <h2>Estudante de Informática</h2>
+            <p>Conheça um pouco sobre mim e minha jornada na tecnologia.</p>
+
+            <h3>Sobre mim</h3>
+            <p>Me chamo Maria Eduarda, tenho 16 anos, sou criativa e feliz.</p>
+            <p>Atualmente, curso Informática na EP Deputado Roberto Mesquita.</p>
+
+            <h3>Meus hobbies</h3>
+            <ul>
+                <li>Assistir séries e filmes</li>
+                <li>Ficar com minha família, namorado e amigos</li>
+                <li>Ouvir músicas</li>
+            </ul>
+
+            <h3>Minhas metas</h3>
+            <ul>
+                <li>Concluir o curso de Informática</li>
+                <li>Fazer uma boa faculdade</li>
+                <li>Ter uma boa renda financeira</li>
+                <li>Construir uma vida próspera e feliz</li>
+            </ul>
+
+            <h3>Tecnologias que estou aprendendo</h3>
+            <div class="tecnologias">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+            </div>
+
+            <a class="voltar" href="#inicio">Voltar ao início</a>
+            <a class="proxima" href="#andriele">Página da Andriele →</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Feito por Andriele Sousa e Maria Eduarda</p>
     </footer>
 
 </body>
